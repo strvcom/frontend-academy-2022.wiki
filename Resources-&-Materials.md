@@ -59,34 +59,3 @@
 *   [@tannerlinsley](https://twitter.com/tannerlinsley) - Tanner Linsley
 *   [@mathias](https://twitter.com/mathias-) - Mathias Bynens
 *   [@rauschma](https://twitter.com/rauschma) - Axel Rauschmayer
-*   [@leeb](https://twitter.com/leeb) - Lee Byron
-*   [@acdlite](https://twitter.com/acdlite) - Andrew Clark
-*   [@mxstbr](https://twitter.com/mxstbr) - Max Stoiber 
-*   [@nikgraf](https://twitter.com/nikgraf) - Nik Graf
-*   [@grabbou](https://twitter.com/grabbou) - Mike Grabowski
-*   [@sophiebits](https://twitter.com/sophiebits) - Sophie Alpert
-*   [@\_ericelliott](https://twitter.com/_ericelliott) - Eric Elliott
-*   [@sebmck](https://twitter.com/sebmck) - Sebastian McKenzie
-*   [@\_chenglou](https://twitter.com/_chenglou) - Cheng Lou
-*   [@sgrove](https://twitter.com/sgrove) - Sean Grove
-*   [@rtfeldman](https://twitter.com/rtfeldman) - Richard Feldman
-*   [@paul\_irish](https://twitter.com/paul_irish) - Paul Irish
-*   [@chriscoyier](https://twitter.com/chriscoyier) - Chris Coyier
-*   [@johnlindquist](https://twitter.com/johnlindquist) - John Lindquist
-*   [@tjholowaychuk](https://twitter.com/tjholowaychuk) - TJ Holowaychuk
-*   [@sindresorhus](https://twitter.com/sindresorhus) - Sindre Sorhus
-*   [@andrestaltz](https://twitter.com/andrestaltz) - André Staltz
-*   [@philhawksworth](https://twitter.com/philhawksworth) - Phil Hawksworth
-*   [@getify](https://twitter.com/getify) - Kyle Simpson
-*   [@mpjme](https://twitter.com/mpjme) - Mattias Petter Johansson
-*   [@youyuxi](https://twitter.com/youyuxi) - Evan You
-*   [@BenLesh](https://twitter.com/BenLesh) - Ben Lesh
-*   [@erikras](https://twitter.com/erikras) - Eric Rasmussen
-*   [@saltnburnem](https://twitter.com/saltnburnem) - Chris DeMars
-*   [@travisneilson](https://twitter.com/travisneilson) - Travis Neilson
-*   [@intelligibabble](https://twitter.com/intelligibabble) - Leland Richardson
-*   [@rachelandrew](https://twitter.com/rachelandrew) - Rachel Andrew
-*   [@sarah\_edo](https://twitter.com/sarah_edo) - Sarah Drasner
-*   [@wesbos](https://twitter.com/wesbos) - Wes Bos
-*   [@stolinski](https://twitter.com/stolinski) - Scott Tolinski
-*   [@OneDevloperArmy](https://twitter.com/OneDevloperArmy) - One Developer Army
