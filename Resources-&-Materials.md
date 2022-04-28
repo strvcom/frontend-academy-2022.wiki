@@ -28,6 +28,7 @@
 *   [https://www.youtube.com/c/LevelUpTuts](https://www.youtube.com/c/LevelUpTuts)
 *   [https://www.youtube.com/c/TraversyMedia](https://www.youtube.com/c/TraversyMedia)
 *   [https://www.youtube.com/c/funfunfunction](https://www.youtube.com/c/funfunfunction)
+*   [https://www.youtube.com/c/TheNetNinja](https://www.youtube.com/c/TheNetNinja)
 
 ## Podcasts to Binge
 
