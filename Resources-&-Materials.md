@@ -36,6 +36,7 @@
 *   [https://http203.libsyn.com/](https://http203.libsyn.com/)
 *   [https://developertea.com/](https://developertea.com/)
 *   [https://podrocket.logrocket.com/](https://podrocket.logrocket.com/)
+*   [https://thecsspodcast.libsyn.com/](https://thecsspodcast.libsyn.com/)
 
 ## Twitter Accounts Worth Following
 
