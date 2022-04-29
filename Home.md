@@ -2,7 +2,7 @@
 
 ***
 
-# Welcome to the STRV Frontend Academy Wiki!
+## Welcome to the STRV Frontend Academy Wiki!
 
 > Here, you'll find all information needed to get started with the Academy, as well as support content we may refer to throughout the course.
 
