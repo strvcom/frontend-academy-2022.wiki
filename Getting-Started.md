@@ -7,4 +7,4 @@
 - Dedication, curiosity, a positive attitude… just someone here to learn and have fun!
 
 ### Tech Setup
-- 
+- [Node.js 12.22.0](https://nodejs.org/) or later. [Node Version Manager](https://github.com/nvm-sh/nvm) is recommended. 
