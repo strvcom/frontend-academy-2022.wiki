@@ -1,4 +1,4 @@
-# Prerequisites
+## Prerequisites
 
 ### Knowledge
 - Familiarity with [Git](https://www.youtube.com/watch?v=RGOj5yH7evk) and [npm](https://css-tricks.com/a-complete-beginners-guide-to-npm/)
@@ -7,4 +7,6 @@
 - Dedication, curiosity, a positive attitude… just someone here to learn and have fun!
 
 ### Tech Setup
-- [Node.js 12.22.0](https://nodejs.org/) or later. [Node Version Manager](https://github.com/nvm-sh/nvm) is recommended. 
+- [Node.js v14](https://nodejs.org/). [Node Version Manager](https://github.com/nvm-sh/nvm) is recommended.
+
+> We suggest Node.js v14 due to recent issues on installing Node.js v16 or above in some architectures.
