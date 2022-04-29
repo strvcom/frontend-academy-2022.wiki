@@ -1,4 +1,4 @@
-## Prerequisites
+# Prerequisites
 
 ### Knowledge
 - Familiarity with [Git](https://www.youtube.com/watch?v=RGOj5yH7evk) and [npm](https://css-tricks.com/a-complete-beginners-guide-to-npm/)
