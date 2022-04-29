@@ -7,6 +7,7 @@
 - Dedication, curiosity, a positive attitude… just someone here to learn and have fun!
 
 ### Tech Setup
-- [Node.js v14](https://nodejs.org/). [Node Version Manager](https://github.com/nvm-sh/nvm) is recommended.
+- [Node.js v14](https://nodejs.org/)
+- [Node Version Manager](https://github.com/nvm-sh/nvm) (recommended)
 
 > We suggest Node.js v14 due to recent issues on installing Node.js v16 or above in some architectures.
