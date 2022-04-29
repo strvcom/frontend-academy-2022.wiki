@@ -27,7 +27,7 @@ From there, you attend regular lessons and get a mentor — an STRV Frontend eng
 
 Throughout the eight weeks, everyone will work on the same real-world project assignment. During the last week, you should have a fully functioning app with basic features that you can share with your friends. After that, you’re free to keep expanding the features with your newly-gained knowledge. We may also add a bonus week, depending on interest and need.
 
-Topics
+## Topics
 
 - React Introduction: Crash Course - [Michal Honc](https://www.linkedin.com/in/michalhonc/)
 - Project Setup with Next.js - [Lucas Constantino](https://www.linkedin.com/in/lucasconstantinosilva/)
