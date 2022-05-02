@@ -1,4 +1,4 @@
-## Docs We Gonna Use
+## Docs We'll Use
 
 *   [https://beta.reactjs.org/](https://beta.reactjs.org/) / [https://reactjs.org/docs/getting-started.html](https://reactjs.org/docs/getting-started.html)
 *   [https://developer.mozilla.org/en-US/docs/Web/JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
