@@ -1,5 +1,3 @@
-# ReactJS Introduction: Crash Course
-
 ## React
 - Open source library from Meta for building user interfaces
 - React is simple. Not easy, simple
