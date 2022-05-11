@@ -399,9 +399,7 @@ const surname = 'Honc'
 - This can be written as `<> </>`
 
 ## DEMO: State with arrays
-- Switch to create-react-app
-- Show that everything is the same but just InputElement is extracted to separate file for readability
-- Also that useState cannot be used outside of a function
+- Switch to create-react-app or wrap code in root function so we can call React hooks
 
 ```diff
 function App() {
