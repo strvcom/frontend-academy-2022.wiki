@@ -1,5 +1,3 @@
-# Introduction
-
 > Speaker: [Daniel Kraus](https://www.linkedin.com/in/daniel-kraus/)
 
 ## Content
