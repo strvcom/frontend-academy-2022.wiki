@@ -1,3 +1,8 @@
+## Resources
+* [Recording](https://drive.google.com/file/d/1BTv6P-S1zGdoexsVfZBPR3wW4NFVR7vj/view?usp=sharing) (Gdrive)
+* [Slides](https://docs.google.com/presentation/d/1NAZZd2mfLfx9g5_VrWSlENrxXRmavXZf5vVNp4LMMXk/edit?usp=sharing) (Gslides)
+* [Slides](https://drive.google.com/file/d/1tToD4MuqYoMU5Bokf7QOJEBCOxQ5WjgF/view?usp=sharing) (PDF)
+
 ## React
 - Open source library from Meta for building user interfaces
 - React is simple. Not easy, simple
