@@ -1,6 +1,6 @@
 > Speaker: [Daniel Kraus](https://www.linkedin.com/in/daniel-kraus/)
 
-## Content
+## Resources
 * [Recording](https://drive.google.com/file/d/1P_AtX4rxRcavEHCHSmNtjUKA828ITCK-/view?usp=sharing) (Gdrive)
 * [Slides](https://docs.google.com/presentation/d/1FOFWHCaz_WC4V_IsZjbsA5BXHDJ9wzgzy1pkBkptG40/edit?usp=sharing) (Gslides)
 * [Slides](https://drive.google.com/file/d/1eFvZYwp-LsVwovhpaqzzsd3_NiXBu5Mj/view?usp=sharing) (PDF)
