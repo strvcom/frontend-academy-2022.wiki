@@ -1,3 +1,5 @@
+> Speaker: [Michal Honc](https://www.linkedin.com/in/michalhonc/)
+
 ## Resources
 * [Recording](https://drive.google.com/file/d/1BTv6P-S1zGdoexsVfZBPR3wW4NFVR7vj/view?usp=sharing) (Gdrive)
 * [Slides](https://docs.google.com/presentation/d/1NAZZd2mfLfx9g5_VrWSlENrxXRmavXZf5vVNp4LMMXk/edit?usp=sharing) (Gslides)
