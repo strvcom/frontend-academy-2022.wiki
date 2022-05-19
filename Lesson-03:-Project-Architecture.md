@@ -8,6 +8,8 @@
 
 ***
 
+## Coding Steps
+
 ### 1. [Next.js Cleanup](https://github.com/strvcom/frontend-academy-2022/pull/2/commits/130c0d8cf28bbd88a551a3b989aee9bda7673344)
 
 - Removal of `pages/api/hello`, `public/vercel.svg`, `styles/Home.modules.css`, and placeholder code in `pages/index`
