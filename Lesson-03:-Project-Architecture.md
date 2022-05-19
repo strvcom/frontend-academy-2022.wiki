@@ -3,6 +3,7 @@
 ## Resources
 
 - [Pull Request](https://github.com/strvcom/frontend-academy-2022/pull/2)
+- Recording (TBA later)
 - [Slides](https://docs.google.com/presentation/d/1tmaJLQbxUNVj0rwTTXxO1RucKY_GfcACxAaoLGBViKw/edit?usp=sharing) (Google Slides)
 - [Slides](https://drive.google.com/file/d/1_WpIyQNr57V2fq6vJkgFNrLxvGcL7yXn/view?usp=sharing) (PDF)
 
