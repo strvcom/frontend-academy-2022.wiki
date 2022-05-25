@@ -35,7 +35,7 @@
 - Navigation
    - Must be buttons, there's a difference between onClick handlers on plain `li` vs. `buttons`
        - `<li role="button" tabIndex="0" onClick={onChange}>` = `<button onClick={onChange}>` [Non-semantic buttons vs. semantic buttons](https://developer.mozilla.org/en-US/docs/Learn/Accessibility/WAI-ARIA_basics#describing_non-semantic_buttons_as_buttons)
-   - Explain need of `aria-label` when a button has only an SVG as a child, not text (Applies to CreateButton too). [aria-label on MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Attributes/aria-label#description)
+   - You should use `aria-label` when a button has only an SVG as a child, not text (Applies to CreateButton too). [aria-label on MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Attributes/aria-label#description)
 
 ## 3. Headings Order
  - Never ever use it based on font size, but based on context
