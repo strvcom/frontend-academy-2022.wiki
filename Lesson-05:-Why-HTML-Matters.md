@@ -9,8 +9,8 @@
 
 #### Other resources
 
-- [A11y Project Checklist](https://www.a11yproject.com/checklist/)
-- [“Accessible headings structure”](https://www.a11yproject.com/posts/how-to-accessible-heading-structure/#wcag-on-headings) on A11Y Project
+- [A11Y Project Checklist](https://www.a11yproject.com/checklist/)
+- [“Accessible headings structure”](https://www.a11yproject.com/posts/how-to-accessible-heading-structure) on A11Y Project
 - [MDN Web Docs - HTML](https://developer.mozilla.org/en-US/docs/Learn/HTML)
 - [MDN Web Docs - Accessibility](https://developer.mozilla.org/en-US/docs/Learn/Accessibility)
 - Something more advanced to study later on, [Structured Data and its impact on SEO](https://developers.google.com/search/docs/advanced/structured-data/intro-structured-data)
