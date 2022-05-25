@@ -1,3 +1,14 @@
+> Speaker: [Konstantin Lebedev](https://konstantinlebedev.com)
+
+## Resources
+
+- [Pull Request]() TBA
+- [Recording](https://drive.google.com/file/d/1_mpymblMgtBCIshKaVQuvdLBcWWNDMV_/view?usp=sharing)
+- [Slides](https://docs.google.com/presentation/d/1AUhVt1V79WfejSQdAtN8azzXbyAMWpvPQiNHPmL25Nc/edit?usp=sharing) (Google Slides)
+- [Slides](https://drive.google.com/file/d/1q07chAxKnpXO7q1y9zN-HK-M0t2HMI8K/view?usp=sharing) (PDF)
+
+***
+
 ### Object types
 
 ```ts
