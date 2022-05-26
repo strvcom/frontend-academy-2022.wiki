@@ -52,7 +52,7 @@
 - Input `type` is important because of:
     - It has impact on appropriate keyboard on mobile
     - It brings by default appropriate format validation (in case of email)
-    - It has impact on autocomplete (firstname, lastname, etc.)
+    - `name` has impact on autocomplete (firstname, lastname, etc.)
 ![input-type-keyboard](https://user-images.githubusercontent.com/5732213/169483622-c24f6410-77d9-4858-b915-65bfab656ba3.png)
 
 ## 5. Head Element
