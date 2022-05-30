@@ -47,8 +47,8 @@
 
 ## 4. Forms
 - Inputs must be wrapped in `<form>` to ensure the form is submittable by ENTER key out of box.
-   - Submit button should be within the `form`, if not, you can use `form="yo-form"` on the submit button outside the `<form id='yo-form'>`. [Explanation of form attribute on MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/button#attr-form)
-- Button element [has default](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/button#attr-type) `type='submit'`. There's a difference between `type="submit"` and `type="button"`. If there is a button (Password Visibility Toggle in our case) within the form that is not supposed to submit it, always define `type="button"`.
+   - Submit button should be within the `form`, if not, you can use `form="yo-form"` on the submit button outside the `<form id="yo-form">`. [Explanation of form attribute on MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/button#attr-form)
+- Button element [has default](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/button#attr-type) `type="submit"`. There's a difference between `type="submit"` and `type="button"`. If there is a button (Password Visibility Toggle in our case) within the form that is not supposed to submit it, always define `type="button"`.
 - Input `type` is important because of:
     - It has impact on appropriate keyboard on mobile
     - It brings by default appropriate format validation (in case of email)
