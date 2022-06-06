@@ -2,7 +2,7 @@
 
 ## Resources
 
-* Pull Request - Will be added on Monday
+* [Pull Request](https://github.com/strvcom/frontend-academy-2022/pull/6)
 * [Recording](https://drive.google.com/file/d/1xcJnVthuG3eaIxlmxCtkgkG2SJ-lRcCc/view?usp=sharing) (Gdrive)
 * [Slides](https://docs.google.com/presentation/d/1LgVE7-FUz170ji2QRdzg5s_oNhvc7VUVMRFVuAqAHng/edit?usp=sharing) (Google Slides)
 * [Slides](https://drive.google.com/file/d/1WU8RyqGpfApJ5l3HdVSiHsUwqtCPadAQ/view?usp=sharing) (PDF)
