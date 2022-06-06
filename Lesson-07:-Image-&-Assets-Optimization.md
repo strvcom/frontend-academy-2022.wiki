@@ -332,5 +332,3 @@
   * [How to optimise fonts for a faster website](https://getpublii.com/blog/how-to-optimise-fonts-for-a-faster-website.html)
   * [Best practices for fonts](https://web.dev/font-best-practices/)
 </details>
-
-## 4. Videos & GIFs
