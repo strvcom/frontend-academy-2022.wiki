@@ -187,7 +187,7 @@
   * [MDN - Responsive Images](https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images)
   * [MDN - Lazy Loading](https://developer.mozilla.org/en-US/docs/Web/Performance/Lazy_loading)
   * [Next Image](https://nextjs.org/docs/api-reference/next/image)
-  * [Next Image](https://nextjs.org/docs/api-reference/next/image)
+  * [Next Image Optimization](https://nextjs.org/docs/basic-features/image-optimization)
 </details>
 
 ## 2. SVGs
