@@ -55,12 +55,12 @@ const Counter = () => {
 ```
 
 * We can calculate a new state based on the previous one:
-```
+```js
 setCount((previousValue) => previousValue + 1)
 ```
 
 * We can reset state value using reserved `key` prop:
-```
+```jsx
 const Counter = () => {
   const [count, setCount] = useState(0)
     
@@ -84,7 +84,7 @@ const App = () => {
 }
 ```
 * If the initial value is a result of an expensive computation, we can pass a function, which will be executed only on the initial render:
-```
+```js
 const getInitialValue = () => {
   // expensive computation
   return 42
@@ -101,7 +101,7 @@ const [value, setValue] = useState(getInitialValue) // note: we're not calling t
 - Empty array `[]` => runs on the first render only
 - Array with values `[value1, value2]` => runs only when valueX has changed
 
-```
+```jsx
 const Greeting = ({ initialName = '' }) => {
   console.log('%c    [Child] render start', 'color: LightCoral')
 
@@ -152,7 +152,7 @@ const App = () => {
 * Some effects (e.g., subscription) require cleanup to prevent memory leaks.
 If an effect returns a function, React will run it when it is time to clean up:
 
-```
+```jsx
 const Child = ({}) => {
   console.log('%c    [Child] render', 'color: LightCoral')
 
@@ -193,7 +193,7 @@ const App = () => {
 * Used as an optimization to avoid expensive calculations on every render
 * "Give the same value unless arguments have changed"
 
-```
+```jsx
 const computeExpensiveValue = (a) => {
   console.log('%cComputing expensive value...', 'color: LightCoral')
 
@@ -228,7 +228,7 @@ const App = () => {
 * Useful when passing callbacks to optimized child components that rely on reference equality to prevent unnecessary renders
 * useCallback(fn, deps) is equivalent to useMemo(() => fn, deps)
 
-```
+```jsx
 
 const List = ({ onItemClick }) => {
   console.log('%c    List: render', 'color: LightCoral')
@@ -282,7 +282,7 @@ const App = () => {
 * It is like useState without re-rendering
 * Mostly used to access DOM elements 
 
-```
+```jsx
 const App = () => {
   const [count, setCount] = useState(0)
   const myRef = useRef(0)
@@ -305,7 +305,7 @@ const App = () => {
 * Accepts a reducer - a pure function that accepts state and action and returns a new state
 * Useful for the case when we have complex states that depend on each other
 
-```
+```jsx
 function reducer(state, action) {
   if (action.type === 'loading') {
     return {
@@ -370,7 +370,7 @@ const App = () => {
 * A technique for passing a ref through a component to one of its children
 * Useful when we need to pass ref to our custom React component
 
-```
+```jsx
 const MyCustomInput = ({ ref }) => {
   // We can't pass ref like that
   return <input ref={ref} placeholder="custom input" />
@@ -416,7 +416,7 @@ const App = () => {
 * This helps reduce the bundle size to delay loading components that aren’t used during the initial render.
 * Requires <React.Suspense> component higher in the rendering tree
 
-```
+```jsx
 // This component is loaded dynamicaally
 const SomeComponent = React.lazy(() => import('./some-component'))
 ```
@@ -426,7 +426,7 @@ const SomeComponent = React.lazy(() => import('./some-component'))
 * At the moment only supports lazy loading components
 * Will handle more use cases in the future
 
-```
+```jsx
 // This component is loaded dynamically
 const OtherComponent = React.lazy(() => import('./OtherComponent'));
 
