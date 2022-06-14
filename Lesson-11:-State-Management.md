@@ -1,0 +1,12 @@
+> Speaker: [Konstantin Lebedev](https://konstantinlebedev.com)
+
+## Resources
+
+* Pull Request - Will be added later this week
+* [Recording]() (Google Drive)
+* [Slides](https://docs.google.com/presentation/d/1JLiXt1RlHz92GseknNms18-Va0eLH3ThEQ1uZhjw4_0/edit?usp=sharing) (Google Slides)
+* [Slides](https://drive.google.com/file/d/1zEN0VvsBMxI5T_p5LQMWypes9oAjzuan/view?usp=sharing) (PDF)
+
+## Lesson notes
+
+WIP
