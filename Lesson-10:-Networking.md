@@ -91,7 +91,8 @@ Here is the list of endpoints for Events:
 As you can see, the API is defined by url and method.
 It's nicely readable and easy to use.
 
-_The Eventio API gets you attendees in the list detail, but for sake of the example imagine the following_
+_The Eventio API gets you attendees in the list detail, but for sake of the example imagine the following:_
+
 Imagine that you need to get a list of attendees that would be interested in the event. That would most likely be exposed on `GET /events/{id}/attendees`.
 So if you want to get all the information for the detail page, you'd need to make two requests, detail of the event and a list of attendees.
 This problem is called **under fetching**, we are getting fewer data from one request than we really need to.
@@ -101,8 +102,12 @@ But you don't need this information, because you are not showing it anywhere, bu
 The bigger the response is, the slower it is as well obviously.
 This problem is called **over fetching**, we are getting more data from one request than we need to.
 
+These problems directly affect the user, because the app needs to make more calls or is getting a huge data load that is unused.
+
 And the last problem of REST is that it's not standardized and is detached from the data type.
 So basically anyone can choose their own style of defining REST API and you can't even be sure of the type you are getting.
+This problem on the other hand doesn't affect the user, _in a perfect world_.
+But because we are humans, and humans made mistakes, there is a high chance of something being wrong, maybe some field is null even if it shouldn't be or anything, and if we are not prepared for it, the app will crash, thus affecting the user, in a more critical way.
 
 ### GraphQL
 
