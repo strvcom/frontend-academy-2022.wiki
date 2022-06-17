@@ -241,6 +241,30 @@ Here is a table of pros and cons of Fetch API:
 | Stream support        |                          |
 | Cache API support     |                          |
 
+Before we dive into creating our own fetch wrapper, let's just do a quick overview of existing solutions.
+The most basic ones are [ky](https://github.com/sindresorhus/ky), [axios](https://axios-http.com/docs/intro) and [superagent](https://visionmedia.github.io/superagent/).
+Ky is wrapping fetch, axios and superagent are wrapping XHR.
+So the libraries come with the pros and cons similar to the table above.
+They provide you with easy to use API as well as some advanced features like request cancellation, automatic body parsing, interceptors and more.
+
+And as for the advanced clients, I'll just quickly go over the most popular ones.
+First on the list is [react-query](https://react-query.tanstack.com/).
+It has a lot of features, but the one that stands out is that it's query agnostic.
+You can use it for REST APIs as well as GraphQL ones.
+
+Same goes for next candidate, [SWR](https://github.com/vercel/swr).
+It's made by Vercel, the same guys that stands behind Next.js.
+So it's main benefit is, that it's built mainly for Next.js, but overall it's less featured than react-query.
+
+And last library worth mentioning is [Apollo Client](https://github.com/apollographql/apollo-client).
+It's a client for GraphQL, but it's a overall better choice for GraphQL than react-query.
+It has built in support for some GraphQL specific features, like persistent queries.
+
+And what does it mean, _"Advanced client"_?
+
+It provides functionalities like client-side caching, normalization, pagination, prefetching, query invalidation, state management, and more.
+React-query has nice comparison table on their website, [check it out](https://react-query.tanstack.com/comparison)
+
 ### Fetch
 
 Let's start with naive implementation in `useEvents` hook. 
