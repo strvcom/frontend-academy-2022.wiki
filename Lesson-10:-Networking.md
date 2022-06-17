@@ -67,7 +67,9 @@ For each response, you'll get a response status code that will give you more inf
 
 We will talk about API in two different contexts.
 First is API as some sort of server that provides you with needed information about entities.
+This is commonly referred to as backend API.
 And the second API is a set of functions/methods that you'll be provided by some library.
+We will use this terminology in the Fetch chapter a lot, so bear this in mind, to not be confused.
 
 There are several ways of defining API (server), but the most used ones are REST and GraphQL, both are using JSON format for data exchange.
 
