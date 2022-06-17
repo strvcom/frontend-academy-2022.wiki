@@ -37,6 +37,8 @@ There are more differences in those versions, but these are the most important f
 
 ### Methods
 
+Each HTTP request must have a method, each serves different purpose in terms of allowed contained data and semantics.
+
 - _CONNECT: establishes connection_
 - **DELETE**: deletes resource
 - **GET**: gets resource
@@ -51,6 +53,8 @@ There are more differences in those versions, but these are the most important f
 *You can cache other requests as well via the Cache API if the browser supports it.
 
 ### Status codes
+
+For each response, you'll get a response status code that will give you more information about whether the request was successfully fulfilled or why it failed. 
 
 - [1xx: Informational messages](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status#information_responses)
 - [2xx: Successful responses](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status#successful_responses)
