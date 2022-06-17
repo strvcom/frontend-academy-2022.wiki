@@ -91,6 +91,12 @@ Here is the list of endpoints for Events:
 As you can see, the API is defined by url and method.
 It's nicely readable and easy to use.
 
+Problems:
+
+<details>
+<summary>Under/Over fetching</summary>
+<blockquote>
+
 _The Eventio API gets you attendees in the list detail, but for sake of the example imagine the following:_
 
 Imagine that you need to get a list of attendees that would be interested in the event. That would most likely be exposed on `GET /events/{id}/attendees`.
@@ -103,11 +109,19 @@ The bigger the response is, the slower it is as well obviously.
 This problem is called **over fetching**, we are getting more data from one request than we need to.
 
 These problems directly affect the user, because the app needs to make more calls or is getting a huge data load that is unused.
+</blockquote>
+</details>
+
+<details>
+<summary>Not typed</summary>
+<blockquote>
 
 And the last problem of REST is that it's not standardized and is detached from the data type.
 So basically anyone can choose their own style of defining REST API and you can't even be sure of the type you are getting.
 This problem on the other hand doesn't affect the user, _in a perfect world_.
 But because we are humans, and humans made mistakes, there is a high chance of something being wrong, maybe some field is null even if it shouldn't be or anything, and if we are not prepared for it, the app will crash, thus affecting the user, in a more critical way.
+</blockquote>
+</details>
 
 ### GraphQL
 
@@ -162,25 +176,29 @@ But GraphQL comes with some problems on its own as well.
 The first of them comes by design.
 
 <details>
-    <summary>Caching</summary>
-    <br/>
-    Because every request is made via POST method and to the same endpoint, it's not cached by the browser.
-    You can cache it by using the Cache API, but that's some additional work.
-    Another workaround is to use <b>persistent queries</b>.
-    What that means is that some queries are exposed on another endpoint, so with this example, we could have an endpoint like this:
+<summary>Caching</summary>
+<blockquote>
 
-    - GET /events/{id}
+Because every request is made via POST method and to the same endpoint, it's not cached by the browser.
+You can cache it by using the Cache API, but that's some additional work.
+Another workaround is to use <b>persistent queries</b>.
+What that means is that some queries are exposed on another endpoint, so with this example, we could have an endpoint like this:
 
-    that would internally execute the query above.
+- GET /events/{id}
+
+that would internally execute the query above.
+</blockquote>
 </details>
 
 And the second problem is backend only, so if you don't care, just skip the next section.
 
 <details>
-    <summary>N+1 problem</summary>
-    Imagine scenario where you have events and attendees.
-    Now let's execute the above query.
-    In a naive world with some basic data retrieval using some ORM, this would create SQL query like this:
+<summary>N+1 problem</summary>
+<blockquote>
+
+Imagine scenario where you have events and attendees.
+Now let's execute the above query.
+In a naive world with some basic data retrieval using some ORM, this would create SQL query like this:
 <br/>
 <code>
 
@@ -194,8 +212,9 @@ And the second problem is backend only, so if you don't care, just skip the next
 
     SELECT * FROM users WHERE id IN (4);
 </code>
-    So, for each attendee, it would create a separate select, which is highly inefficient.
-    The name of the problem comes from the number of selects, there is one for events and N for every attendee.
+So, for each attendee, it would create a separate select, which is highly inefficient.
+The name of the problem comes from the number of selects, there is one for events and N for every attendee.
+</blockquote>
 </details>
 
 ### gRPC
