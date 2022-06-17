@@ -25,12 +25,15 @@ It also requires a handshake to be done before data is encrypted and sent.
 
 ## HTTP
 
-Built on top of TCP and TLS, so for each _host_, there is a need for at least two handshakes.
+HTTP is built on top of TCP and TLS, so for each _host_, there is a need for at least two handshakes.
+So if you are getting fonts from google and have some images loaded from your CDN you are already on four handshakes minimum.
 
-- HTTP 1.0: each request needs separate connection -> handshakes
+- HTTP 1.0: each request needs a separate connection -> lot of handshakes
 - HTTP 1.1: multiple files from the same host can be sent over the same connection, and can be requested in parallel
 - HTTP 2.0: parallel requests can be completed in no particular order of execution
 - HTTP 3.0: replaces TCP and TLS with UDP and QUIC, which is faster and more reliable and requires fewer handshakes
+
+There are more differences in those versions, but these are the most important for us.
 
 ### Methods
 
