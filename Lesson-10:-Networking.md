@@ -38,14 +38,14 @@ There are more differences in those versions, but these are the most important f
 ### Methods
 
 - _CONNECT: establishes connection_
-- DELETE: deletes resource
-- GET: gets resource
+- **DELETE**: deletes resource
+- **GET**: gets resource
   - GET is the only one from the common methods that are cached by the browser by default*
 - _HEAD: gets the same headers as GET request_
 - _OPTIONS: get a list of permitted methods for url/host_
-- PATCH: updates resource (partial update)
-- POST: general-purpose method for manipulating data (used as create most of the time)
-- PUT: updates resource (full override)
+- **PATCH**: updates resource (partial update)
+- **POST**: general-purpose method for manipulating data (used as create most of the time)
+- **PUT**: updates resource (full override)
 - _TRACE: ping with message_
 
 *You can cache other requests as well via the Cache API if the browser supports it.
