@@ -22,3 +22,109 @@ For dealing with UI state, we recommend using Context API (for applications with
 
 For dealing with async state, we recommend using React-query for REST APIs and Apollo Client for GraphQL.
 
+## Context API
+
+To use Context API, we need to:
+
+1. Create the context
+2. Feed it data
+3. Plug it into our component tree
+4. Subscribe to it from the components that need that data
+
+Create the context:
+
+```tsx
+export type ContextValue = {
+  view: ViewType
+  setView: (view: ViewType) => void
+  filter: FilterType
+  setFilter: (filter: FilterType) => void
+}
+
+export const DashboardContext = createContext<ContextValue>({
+  view: ViewType.GRID,
+  setView: () => {},
+  filter: FilterType.ALL,
+  setFilter: () => {},
+})
+
+export const useDashboardContext = () => {
+  return useContext(DashboardContext)
+}
+```
+
+Feed it data:
+
+```tsx
+export const DashboardContextProvider: FC<{ children: ReactNode }> = ({
+  children,
+}) => {
+  const [view, setView] = useState<ViewType>(ViewType.GRID)
+  const [filter, setFilter] = useState<FilterType>(FilterType.ALL)
+
+  // always memo the context value to avoid re-rendering all the time
+  const value = useMemo(
+    () => ({
+      view,
+      setView,
+      filter,
+      setFilter,
+    }),
+    [view, filter]
+  )
+
+  return (
+    <DashboardContext.Provider value={value}>
+      {children}
+    </DashboardContext.Provider>
+  )
+}
+```
+
+Plug it into the component tree:
+
+```tsx
+function MyApp({ Component, pageProps }: AppProps) {
+  return (
+    <>
+      <GlobalStyle />
+      <HeadDefault />
+      <DashboardContextProvider>
+        <Component {...pageProps} />
+      </DashboardContextProvider>
+    </>
+  )
+}
+```
+
+Use it from the components:
+
+```tsx
+const { filter, setFilter, view, setView } = useDashboardContext()
+```
+
+## Context API gotchas
+
+- when part of the context changes, all components subscribed to the context will re-render (regardless of whether they're subscribed to the part of the context that changed or not)
+- it scales poorly as the amount of managed global state grows
+
+## React-query
+
+It lets use fetch, cache, and update data in your React applications all without touching any "global state".
+
+Usage example:
+
+```tsx
+const result = useQuery<Event[], Error>('events', async () => {
+    const response = await api.get('/events')
+
+    // to handle error state correctly, react-query needs to throw an error in case of unsuccessful responses (fetch doesn't do that by default)
+    if (!response.ok) {
+      throw new Error(`Failed to load events`)
+    }
+
+    return (await response.json()) as Event[]
+  })
+```
+
+
