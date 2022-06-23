@@ -41,3 +41,5 @@ For a Frontend Engineer all these methods usually yield authentication tokens th
 
 ## The Best ~~PRACTICE~~ Effort
 Every approach will have some security risks and therefore we always can only make the best effort to mitigate certain vulnerabilities. One the good approaches to tokens storage is to keep **refresh token in httpOnly, secure, sameSite cookie** and **access token in app memory only**. This way on every page reload we would lose the access token but thanks to having access to the cookies on the server side, we could generate a new one and provide it back to our client application - this flow fits Next.js SSR capabilities very well. A very good overview of such approach can be found in [this hasura article](https://hasura.io/blog/best-practices-of-using-jwt-with-graphql/).
+
+_Checklist and approach to come bit later_
