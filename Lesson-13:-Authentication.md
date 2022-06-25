@@ -42,4 +42,124 @@ For a Frontend Engineer all these methods usually yield authentication tokens th
 ## The Best ~~PRACTICE~~ Effort
 Every approach will have some security risks and therefore we always can only make the best effort to mitigate certain vulnerabilities. One of the good approaches to tokens storage is to keep **refresh token in httpOnly, secure, sameSite cookie** and **access token in app memory only**. This way on every page reload we would lose the access token but thanks to having access to the cookies on the server side, we could generate a new one and provide it back to our client application - this flow fits Next.js SSR capabilities very well. A very good overview of such approach can be found in [this hasura article](https://hasura.io/blog/best-practices-of-using-jwt-with-graphql/).
 
-_Checklist and approach to come bit later_
+## Authentication Implementation Checklist
+Following this checklist should allow you to implement a typical functioning authentication flow with an access token and a refresh token. It is your choice where you decide to persist tokens and user information but lets have a look at the options:
+
+1. **Login** Request
+    - [ ]  **Redirect**
+    - [ ]  Reflect Logged In State in UI - **Store User**
+        - [ ]  Handle Page Reload - **Persist User**
+    - [ ]  Save or Persist JWT **Tokens**
+    - [ ]  *Optional*: Persist Only When `Remember me` Checked
+2. **Logout** - Allow Other User
+    - [ ]  **Clear** Global State and Persisted Stuff
+3. **Private API client**
+    - [ ]  Append **Access Token** to **Authorization Header**
+4. Handle **Access Token Expiration (403 status)**
+    - [ ]  Use **Refresh Token** endpoint
+    - [ ]  Append **Access Token** to **Authorization Header**
+    - [ ]  **Repeat** Initially Failed **Request**
+5. Handle **Refresh Token Expiration**
+    - [ ]  **Logout** - **Clear** Global State and Persisted Stuff
+    - [ ]  **Redirect** **to Login**
+6. Handle **Protected Routes**
+    - [ ]  Redirect to Login if User is **Not Authorized** (role, logged in)
+    - [ ]  *NiceToHave*: After Login Redirect to Previously Requested Page
+
+### Persisting User Information
+This is usually important to reflect in the UI user's presence, typically in website's profile section or header. Usually backend offers as an endpoint to `get` current user information. This is a perfect candidate for React Query `useQuery` hook as thanks to the cache we can use the query across the whole application instead of context or other global state manager. We don't need `userId` either as a good backend should extract it from the JWT access token we append to the request. If we don't have the endpoint as in Eventio case, we just store the user info globally (context, redux, zustand) and persist it (localstorage).
+
+### Persisting Tokens
+As discussed in Authentication Overview, having refresh token in the cookie should be preferred. 
+
+### Logout
+Whatever we persist relating to the logged-in user has to be cleaned upon logout so that we can prepare clean application state for a new user. Note that logout should happen also when the refresh token expires, or during access token expiration if refresh token does not exist.
+
+### API Client
+Creating a custom API client as in the networking academy lesson is not preferred (though knowing how to is great), given existing tested and comprehensive solutions such as [ky](https://github.com/sindresorhus/ky), which are extending the client's capabilities with before and after interceptors (hooks in ky terminology) or even retry logic.
+
+Interceptors are handy in many ways:
+
+after request
+- persisting tokens
+- transforming irregular backend response into consistent data object
+- refreshing access token in case of 403 status
+- repeating failed request with a fresh access token
+- logout action in case of expired refresh token
+
+before request
+- appending access token to the authorization header
+
+### Refresh token flow
+Probably the most important interceptor is the one to handle expired access token when we receive 403 from the backend (not that great backend might return 400 status with a specific error message). Upon 403, we know we should use stored refresh token and hit the refresh API endpoint to get a fresh access token. If the refresh succeeds, we repeat the failed request with the same parameters. And if the refresh fails, we logout the user and redirect them to a login screen.
+
+```ts
+const handleUnauthorized: AfterRequestInterceptor = async (
+  request,
+  options,
+  response,
+  context
+) => {
+  if (response.status === 403 || response.status === 401) {
+    const refreshToken = getRefreshToken()
+    if (!refreshToken) {
+      return response
+    }
+
+    // persistTokens interceptor will store the tokens if refresh succeeds
+    const refreshResponse = await api.post('/auth/native', {
+      json: { refreshToken },
+    })
+    if (refreshResponse.status >= 400) {
+      void router.replace({
+        pathname: Routes.LOGIN,
+        // we need to clear persisted stuff and context
+        query: { from: 'unauthorized' },
+      })
+      return response
+    }
+
+    // repeat request with fresh accessToken
+    return await context.client.makeRequest(request.url, { ...options })
+  }
+
+  return response
+}
+```
+
+### Protecting Routes
+There are routes that should be access by logged-in users only, or by users with specified roles. If the user is not logged in and tries to access a protected route, we should redirect them to login. In Next.js doing this on the client can be achieved by a reusable higher order component implementation:
+
+```ts
+import type { NextPage } from 'next'
+import { useRouter } from 'next/router'
+import { useEffect } from 'react'
+
+import { useUserContext } from '~/features/auth/contexts/userContext'
+import { Routes } from '~/features/core/constants/routes'
+
+export const withPrivateRoute = (WrappedComponent: NextPage): NextPage => {
+  const HOCComponent: NextPage = ({ ...props }) => {
+    const router = useRouter()
+    const { user } = useUserContext()
+    useEffect(() => {
+      if (!user) void router.replace(Routes.LOGIN)
+    }, [router, user])
+
+    return <WrappedComponent {...props} />
+  }
+
+  return HOCComponent
+}
+```
+
+...and used in the page
+```ts
+export const CreateEventPage = withPrivateRoute(Page)
+```
+
+But with a client implementation and in the case the protected route is users first entry to the website, the first render of the page will likely happen without us knowing if the user is logged in or not (eg. in eventio case, we have to wait for our useEffect to get persisted user from the localstorage), and that is why redirect will come bit 'late'. 
+
+We either let the user see the protected route for a split second, or show them a blank page (`if (!user) return null`) or a loading spinner(`if(!user) return <Spinner/>`) until we get the user's state. That is why having access to the user's access or refresh token during server side rendering can help us improving UX by figuring out user's logged-in state before protected route is rendered. See advanced (though simple) middleware implementation:
+
+- https://github.com/strvcom/frontend-academy-2022/pull/20
