@@ -135,22 +135,23 @@ import type { NextPage } from 'next'
 import { useRouter } from 'next/router'
 import { useEffect } from 'react'
 
-import { useUserContext } from '~/features/auth/contexts/userContext'
+import { getPersistedUser } from '~/features/auth/storage'
 import { Routes } from '~/features/core/constants/routes'
 
 export const withPrivateRoute = (WrappedComponent: NextPage): NextPage => {
   const HOCComponent: NextPage = ({ ...props }) => {
     const router = useRouter()
-    const { user } = useUserContext()
     useEffect(() => {
+      const user = getPersistedUser()
       if (!user) void router.replace(Routes.LOGIN)
-    }, [router, user])
+    }, [router])
 
     return <WrappedComponent {...props} />
   }
 
   return HOCComponent
 }
+
 ```
 
 ...and used in the page
@@ -163,3 +164,6 @@ But with a client implementation and in the case the protected route is users fi
 We either let the user see the protected route for a split second, or show them a blank page (`if (!user) return null`) or a loading spinner(`if(!user) return <Spinner/>`) until we get the user's state. That is why having access to the user's access or refresh token during server side rendering can help us improving UX by figuring out user's logged-in state before protected route is rendered. See advanced (though simple) middleware implementation:
 
 - https://github.com/strvcom/frontend-academy-2022/pull/20
+
+## Using NextAuth.js
+Probably the most feature rich and battle tested library we can use (and recommend) for Next.js authentication is [NextAuth.js](https://next-auth.js.org/). I would just suggest using at the point when you understand how things are connected in Next.js, otherwise you risk losing valuable context due to the library's abstraction.
