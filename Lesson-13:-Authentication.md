@@ -9,6 +9,8 @@
 * [Slides](https://docs.google.com/presentation/d/1WPl0U2wnF1FRc6wGO7KuZUzyo2cVa3IWU31wQUjmPeo/edit?usp=sharing) (Google Slides)
 * [Slides](https://drive.google.com/file/d/1r2FbPHPUvU1azPm9aRvtR1Lx8tyAsBXv/view?usp=sharing) (PDF)
 
+***
+
 ## Authentication Overview
 Knowing good authentication patterns is a super important part of Frontend development, because we will face authentication implementation almost in every app. While it feels scary, mostly due to its security connection, when we outline and follow a reasonable implementation framework, the complex connected map of interactions becomes just series of steps to fulfil.  
 
