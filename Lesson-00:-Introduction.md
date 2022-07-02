@@ -5,8 +5,10 @@
 * [Slides](https://docs.google.com/presentation/d/1FOFWHCaz_WC4V_IsZjbsA5BXHDJ9wzgzy1pkBkptG40/edit?usp=sharing) (Gslides)
 * [Slides](https://drive.google.com/file/d/1eFvZYwp-LsVwovhpaqzzsd3_NiXBu5Mj/view?usp=sharing) (PDF)
 
-## Links
+### Other
 * [Conscious Software Development](https://www.strv.com/blog/conscious-software-development-the-philosophy-of-strvs-frontend-team-engineering-insidestrv), STRV Frontend's team philosophy
+
+***
 
 ## App We're Going to Build: Eventio
 
