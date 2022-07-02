@@ -9,6 +9,8 @@
 
 ***
 
+## Lesson Content
+
 ### Object types
 
 ```ts
