@@ -9,8 +9,6 @@
 
 ***
 
-## Lesson notes
-
 ## Installation
 
 ### Jest
@@ -23,7 +21,7 @@ yarn add jest ts-jest ts-node -D
 
 Create `jest.config.ts` in the root of your project:
 
-```
+```ts
 import nextJest from 'next/jest'
 import { join } from 'path'
 import { pathsToModuleNameMapper } from 'ts-jest'
@@ -65,7 +63,7 @@ yarn add tsconfig-paths-webpack-plugin -D
 
 Update `main.js` in `.storybook/`
 
-```
+```ts
 const TsconfigPathsPlugin = require('tsconfig-paths-webpack-plugin')
 
 module.exports = {
@@ -93,7 +91,7 @@ module.exports = {
 
 Update `preview.js` in `.storybook/`
 
-```
+```tsx
 import { GlobalStyle } from '../src/features/ui/theme/global'
 
 export const parameters = {
@@ -132,7 +130,7 @@ npx cypress open
 
 Update `cypress.config.js` in root of your project:
 
-```
+```ts
 /* eslint-disable import/no-default-export,@typescript-eslint/no-unused-vars,@typescript-eslint/no-misused-promises */
 import { defineConfig } from 'cypress'
 import http from 'http'
@@ -185,7 +183,7 @@ export default defineConfig({
 
 Update `tsconfig.ts` in the root of the project:
 
-```
+```ts
 {
   "compilerOptions": {
     "target": "es5",
@@ -228,7 +226,7 @@ Update `tsconfig.ts` in the root of the project:
 
 Create `tsconfig.ts` in `cypress/`
 
-```
+```ts
 {
   "compilerOptions": {
     "target": "es5",
