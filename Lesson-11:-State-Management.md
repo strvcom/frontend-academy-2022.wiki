@@ -7,6 +7,8 @@
 * [Slides](https://docs.google.com/presentation/d/1JLiXt1RlHz92GseknNms18-Va0eLH3ThEQ1uZhjw4_0/edit?usp=sharing) (Google Slides)
 * [Slides](https://drive.google.com/file/d/1zEN0VvsBMxI5T_p5LQMWypes9oAjzuan/view?usp=sharing) (PDF)
 
+***
+
 ## Lesson notes
 
 As your application grows, the ability to share state amongst different components in your application will inevitably become an issue. In some cases _prop-drilling_ (lifting the state up to the closest common parent and then passing it down as props) can be fine, but if it makes your components less reusable and more tightly coupled to their position within a component tree, then you may want to start using a global state management library or React's own Context API.
