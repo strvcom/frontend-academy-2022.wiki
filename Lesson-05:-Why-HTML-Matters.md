@@ -7,7 +7,7 @@
 - [Slides](https://docs.google.com/presentation/d/1WjPdaHxQN2LrvCJAoapPhyG66tGvGUekd1Z1J_7TBsI/edit?usp=sharing) (Google Slides)
 - [Slides](https://drive.google.com/file/d/1E8i5XSulWo56dFGOoV9hzlyZjzVmonOk/view?usp=sharing) (PDF)
 
-#### Other resources
+### Other resources
 
 - [A11Y Project Checklist](https://www.a11yproject.com/checklist/)
 - [“Accessible headings structure”](https://www.a11yproject.com/posts/how-to-accessible-heading-structure) on A11Y Project
