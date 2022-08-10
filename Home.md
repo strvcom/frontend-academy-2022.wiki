@@ -29,21 +29,21 @@ Throughout the eight weeks, everyone will work on the same real-world project as
 
 ## Topics
 
-- React Introduction: Crash Course - [Michal Honc](https://www.linkedin.com/in/michalhonc/)
-- Project Setup with Next.js - [Lucas Constantino](https://www.linkedin.com/in/lucasconstantinosilva/)
-- Project Architecture - [Matej Polak](https://www.linkedin.com/in/matěj-polák/)
-- TypeScript: Crash Course - [Konstantin Lebedev](https://www.linkedin.com/in/konstantin-lebedev/) [(blog)](https://konstantinlebedev.com/)
-- Why HTML Matters - [Daniel Kraus](http://linkedin.com/in/daniel-kraus)
-- Styling in React - [Jan Hoffman](https://www.linkedin.com/in/jan-hoffman/)
-- Image/Assets Optimizations - [Dave Nguyen](https://www.linkedin.com/in/iamhai/)
-- Built-in APIs in React - [Yulia Butyrskaya](https://www.linkedin.com/in/yulia-butyrskaya/)
-- Data Manipulation - [Lucas Constantino](https://www.linkedin.com/in/lucasconstantinosilva/)
-- Networking - [Dan Balarin](https://www.linkedin.com/in/dan-balarin/)
-- State Management - [Konstantin Lebedev](https://www.linkedin.com/in/konstantin-lebedev/) [(blog)](https://konstantinlebedev.com/)
-- Forms - [Lukas Polak](https://www.linkedin.com/in/lukaspolak-4c50/) [(blog)](https://www.lukaspolak.com/)
-- Authentication - [Aron Berezkin](https://www.linkedin.com/in/aronberezkin/) [(blog)](https://www.aronberezkin.com/)
-- Storybook + Testing (Cypress) - [Michal Jarnot](https://www.linkedin.com/in/michaljarnot/)
-- DevTools - [Michal Honc](https://www.linkedin.com/in/michalhonc/)
+1. [React Introduction: Crash Course](https://github.com/strvcom/frontend-academy-2022/wiki/Lesson-01:-React-Crash-Course) - by [Michal Honc](https://www.linkedin.com/in/michalhonc/)
+1. [Project Setup with Next.js](https://github.com/strvcom/frontend-academy-2022/wiki/Lesson-02:-Project-Setup) - by [Lucas Constantino](https://www.linkedin.com/in/lucasconstantinosilva/)
+1. [Project Architecture](https://github.com/strvcom/frontend-academy-2022/wiki/Lesson-03:-Project-Architecture) - by [Matej Polak](https://www.linkedin.com/in/matěj-polák/)
+1. [TypeScript: Crash Course](https://github.com/strvcom/frontend-academy-2022/wiki/Lesson-04:-TypeScript) - by [Konstantin Lebedev](https://www.linkedin.com/in/konstantin-lebedev/) [(blog)](https://konstantinlebedev.com/)
+1. [Why HTML Matters](https://github.com/strvcom/frontend-academy-2022/wiki/Lesson-05:-Why-HTML-Matters) - by [Daniel Kraus](http://linkedin.com/in/daniel-kraus)
+1. [Styling in React](https://github.com/strvcom/frontend-academy-2022/wiki/Lesson-06:-Styling) - by [Jan Hoffman](https://www.linkedin.com/in/jan-hoffman/)
+1. [Image & Assets Optimizations](https://github.com/strvcom/frontend-academy-2022/wiki/Lesson-07:-Image-&-Assets-Optimization) - by [Dave Nguyen](https://www.linkedin.com/in/iamhai/)
+1. [Built-in APIs in React](https://github.com/strvcom/frontend-academy-2022/wiki/Lesson-08:-Built-in-React-APIs) - by [Yulia Butyrskaya](https://www.linkedin.com/in/yulia-butyrskaya/)
+1. [Data Manipulation](https://github.com/strvcom/frontend-academy-2022/wiki/Lesson-09:-Data-Manipulation) - by [Lucas Constantino](https://www.linkedin.com/in/lucasconstantinosilva/)
+1. [Networking](https://github.com/strvcom/frontend-academy-2022/wiki/Lesson-10:-Networking) - by [Dan Balarin](https://www.linkedin.com/in/dan-balarin/)
+1. [State Management](https://github.com/strvcom/frontend-academy-2022/wiki/Lesson-11:-State-Management) - by [Konstantin Lebedev](https://www.linkedin.com/in/konstantin-lebedev/) [(blog)](https://konstantinlebedev.com/)
+1. [Forms](https://github.com/strvcom/frontend-academy-2022/wiki/Lesson-12:-Forms) - by [Lukas Polak](https://www.linkedin.com/in/lukaspolak-4c50/) [(blog)](https://www.lukaspolak.com/)
+1. [Authentication](https://github.com/strvcom/frontend-academy-2022/wiki/Lesson-13:-Authentication) - by [Aron Berezkin](https://www.linkedin.com/in/aronberezkin/) [(blog)](https://www.aronberezkin.com/)
+1. [Storybook + Testing (Cypress)](https://github.com/strvcom/frontend-academy-2022/wiki/Lesson-14:-Testing) - by [Michal Jarnot](https://www.linkedin.com/in/michaljarnot/)
+1. [DevTools](https://github.com/strvcom/frontend-academy-2022/wiki/Lesson-15:-Dev-Tools) - by [Michal Honc](https://www.linkedin.com/in/michalhonc/)
 
 ## Mentoring
 
