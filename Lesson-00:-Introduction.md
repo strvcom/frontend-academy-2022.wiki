@@ -14,7 +14,7 @@
 
 A web app that allows registered users to sign up for and create events.
 
-- [REST API Documentation](https://strvtestprojectv2.docs.apiary.io/)
+- [REST API Documentation](https://strvfrontendtestproject.docs.apiary.io/)
 - [UI Design in Figma](https://www.figma.com/file/1sXplbYZYnKSb6eXaJ44pT/Eventio---Frontend-Test-Project)
 
 
