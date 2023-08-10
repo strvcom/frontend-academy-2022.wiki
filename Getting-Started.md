@@ -9,5 +9,3 @@
 ### Tech Setup
 - [Node.js v18](https://nodejs.org/)
 - [Node Version Manager](https://github.com/nvm-sh/nvm) (recommended)
-
-> We suggest Node.js v14 due to recent issues on installing Node.js v16 or above in some architectures.
